@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 // this page governs the product.
 //
 // The boundary section here is about ACCESS, because that is what this product actually asks // for and what a buyer is actually weighing. Every sibling agent reads a bounded thing: contracts, // a brand guide, a book of business. This one is pointed at an inbox and a calendar, which do not // separate work from the rest of a life and which contain other people's information as much as // the customer's. // // So it says three things plainly: the customer decides what it may read rather than discovering // the default later, the customer stays responsible for anything sent under their name, and // third parties in that mailbox never agreed to anything. The third is the one a customer will // not think of and the one most likely to matter to them. // // Not reviewed by a lawyer, and governing law is asserted from the business address rather than // on advice. Have counsel read this before relying on it.
-const EFFECTIVE = "September 6, 2026";
+const EFFECTIVE = "December 28, 2026";
 
 const SECTIONS: LegalSection[] = [
   {
@@ -98,7 +98,7 @@ const SECTIONS: LegalSection[] = [
     blocks: [
       {
         kind: "prose",
-        text: `This site links out to Apollo Claw and to Cal.com for booking a call, and may link to other third parties. Those services are run by other people under their own terms and privacy policies, and we are not responsible for their content or their handling of your information.`,
+        text: `This site links out to Apollo Claw, where a call is booked on a calendar run by Cal.com, and may link to other third parties. Those services are run by other people under their own terms and privacy policies, and we are not responsible for their content or their handling of your information.`,
       },
     ],
   },
