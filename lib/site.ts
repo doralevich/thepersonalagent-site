@@ -6,13 +6,9 @@ export const SITE_URL = "https://thepersonalagent.ai";
 
 export const SITE_NAME = "The Personal Agent";
 
-/** Self-serve. The questionnaire and the checkout both run on ApolloClaw, so every
- *  "Build Your Agent" CTA points there. The slug is `personal` - BUILD_SLUGS in apolloclaw2
- *  maps it to the `personal` agent type. */
-export const BUILD_LINK = "https://www.apolloclaw.ai/build/personal";
-
-/** Consultation. cal.com is canonical - the old calendly link is stale. */
-export const DEMO_LINK = "https://cal.com/therealdaveo/apollo-claw";
+/** The one call to action, everywhere: "Book a Discovery Call". The self-serve "Build Your Agent"
+ *  link was removed Dec 28 2026 (David: clients do not register and build online). */
+export const DISCOVERY_CALL_LINK = "https://cal.com/therealdaveo/apollo-claw";
 
 /**
  * The share card. One image for every page, and one constant so it cannot drift.

@@ -2,7 +2,7 @@ import Link from "next/link";
 import Nav from "./components/Nav";
 import { Footer } from "./components/Footer";
 import { Label } from "./components/PageHero";
-import { CtaPair, ClosingCta } from "./components/Cta";
+import { BookCall, ClosingCta } from "./components/Cta";
 import { Hero } from "./components/Hero";
 import { FAQ } from "./components/FAQ";
 import { CAPABILITIES, PROCESS, TESTIMONIALS, FAQS } from "@/lib/content";
@@ -122,17 +122,7 @@ export default function Home() {
             <div className="text-center mb-12">
               <Label on="dark">The Process</Label>
               <h2 className="text-3xl md:text-4xl font-bold text-white leading-tight">
-                {/* "From Consultation to Running in 2 Weeks" was not true and had not been for
-                    a while. The agent is built online from the questionnaire and is running
-                    about fifteen minutes later - which this very page already said two sections
-                    down, in the closing CTA: "Build your agent yourself in about fifteen
-                    minutes". The site was quoting two different setup times to the same reader.
-
-                    Both halves of the new line are real, and they are different things: fifteen
-                    minutes is when it starts working, and the weeks after are when it stops
-                    needing editing. The three steps below already told that story - only the
-                    heading was still selling a two-week onboarding. */}
-                Running in Fifteen Minutes. Better Every Week.
+                Built Around Your Day. Better Every Week.
               </h2>
             </div>
             <div className="grid md:grid-cols-3 gap-8">
@@ -247,13 +237,13 @@ export default function Home() {
               Built for People Who Need More Than Another App
             </h2>
             <p className="text-lg text-gray-300 mb-10 leading-relaxed max-w-3xl mx-auto">
-              Two ways to start. Build your agent yourself in about fifteen minutes, or have us scope
-              and configure it around your day on a call.
+              It starts with a call. We learn how your day runs, then scope and configure your agent
+              around it.
             </p>
-            <CtaPair size="lg" on="dark" />
+            <BookCall size="lg" on="dark" />
             <p className="text-sm text-gray-400 mt-6">
-              Custom deployments are scoped to your systems, your volume and how much you want the
-              agent to own, and priced during your consultation.
+              Every agent is scoped to your systems, your volume and how much you want the agent to
+              own.
             </p>
           </div>
         </section>
