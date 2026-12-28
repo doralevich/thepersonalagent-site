@@ -66,7 +66,7 @@ const organizationSchema = {
       // product than the pages it sits on.
       description:
         "A private AI personal assistant for executives, founders, consultants, parents, caregivers and anyone running a household alongside a job. Inbox triage and reply drafting, calendar management, briefs before what matters, research, notes and follow-up.",
-      telephone: "(917) 363-5487",
+      telephone: "516-814-9976",
       address: {
         "@type": "PostalAddress",
         streetAddress: "69 Roslyn Road",
