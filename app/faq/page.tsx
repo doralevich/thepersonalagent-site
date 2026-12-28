@@ -10,13 +10,11 @@ import { SITE_URL, breadcrumb, pageMeta } from "@/lib/site";
 export const metadata: Metadata = pageMeta({
   title: "Frequently Asked Questions",
   description:
-    "What it reads, whether it sends as you, where your data lives, email and calendar compatibility, setup time, cost, and whether it replaces an assistant.",
+    "What it reads, whether it sends as you, where your data lives, email and calendar compatibility, and whether it replaces an assistant.",
   path: "/faq",
   keywords: [
     "AI assistant FAQ",
-    "AI personal assistant cost",
     "email calendar AI compatibility",
-    "AI agent setup time",
   ],
 });
 

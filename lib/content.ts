@@ -202,8 +202,4 @@ export const FAQS = [
     q: "How long does setup take?",
     a: "It depends on the tools you connect and the work your agent takes on. We map out both with you first, including your day, your people, your voice and the boundaries you set. Then we build your agent and run it through real scenarios before go-live. It keeps getting better after that, and the drafts need less editing every week.",
   },
-  {
-    q: "What does it cost?",
-    a: "It depends on your systems, your volume and how much you want it to own. Book a discovery call and we will scope it with you.",
-  },
 ];

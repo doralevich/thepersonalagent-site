@@ -158,8 +158,8 @@ export const AUDIENCE_PAGES: Audience[] = [
         body: "What you promised in a meeting comes back on schedule, so the things that compound stop depending on a quiet week that never arrives.",
       },
       {
-        title: "It Costs Less Than the Alternative",
-        body: "This is the part of an assistant's job that does not need a person, at a price that does not need a funding round.",
+        title: "The Work That Does Not Need a Person",
+        body: "Inbox sorting, scheduling, reminders and first drafts, handled in the background while you build.",
       },
       {
         title: "You Keep Every Relationship",
