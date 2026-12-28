@@ -86,20 +86,14 @@ export const CAPABILITIES = [
   },
 ];
 
-// THE FIRST STEP IS MINUTES, NOT A DAY. "Day 1" implied an onboarding call before anything
-// happened; the questionnaire IS the configuration, and the agent is built from it. The label is
-// the only thing that changed here - what the step describes was always the questionnaire.
-//
-// The label has to fit an 80px circle beside "Week 1" and "Month 1+". "Minute 1" was tried and
-// overflowed it - eight characters of wide uppercase with tracking, running past the border.
-// "15 min" fits on one line and is better anyway: the number is the point, and it is now in the
-// circle rather than only in the heading above.
+// The phase label has to fit an 80px circle beside "Week 1" and "Month 1+", so keep it short. It
+// makes no promise about how long setup takes.
 export const PROCESS = [
   {
-    phase: "15 min",
+    phase: "Setup",
     num: "01",
     title: "You Tell It Your Day and Your Lines",
-    body: "How your week actually runs, who matters at work and at home, what has to be protected, and how you sound when you write. Then the boundaries: what it may read, what it may send unattended, and what always waits for you. That is the questionnaire, and it is the whole of the setup.",
+    body: "How your week actually runs, who matters at work and at home, what has to be protected, and how you sound when you write. Then the boundaries: what it may read, what it may send unattended, and what always waits for you. We build your agent from it and run it through real scenarios before go-live.",
   },
   {
     phase: "Week 1",
@@ -206,10 +200,10 @@ export const FAQS = [
   },
   {
     q: "How long does setup take?",
-    a: "About fifteen minutes. The questionnaire is the configuration - your day, your people, your voice and the boundaries you set - so the agent is built from it and running as soon as you connect the inbox and calendar. It keeps getting better after that: the first week is when the pile stops being a pile, and the drafts need less editing every week after. If you would rather we scoped and built it with you, a consultation does that instead.",
+    a: "It depends on the tools you connect and the work your agent takes on. We map out both with you first, including your day, your people, your voice and the boundaries you set. Then we build your agent and run it through real scenarios before go-live. It keeps getting better after that, and the drafts need less editing every week.",
   },
   {
     q: "What does it cost?",
-    a: "You can build your agent online and see the price before you pay anything. For a deployment scoped to your systems, your volume and how much you want it to own, book a consultation and we will give you a number.",
+    a: "It depends on your systems, your volume and how much you want it to own. Book a discovery call and we will scope it with you.",
   },
 ];
